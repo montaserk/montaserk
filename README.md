@@ -39,7 +39,7 @@ I build practical digital systems that solve real operational problems. Over the
 ### Contact
 
 - Email: hadhearamontaser@gmail.com
-- LinkedIn: [add your LinkedIn URL]
+- LinkedIn:  www.linkedin.com/in/montaser-hadheara-7937a5370
 - Location: Yemen
 ## Hi there 👋
 
